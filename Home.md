@@ -1,4 +1,4 @@
-welcome to the dumpster
+🗑 welcome to the dumpster 🗑 
 
 # Table of Contents
 * Introduction
