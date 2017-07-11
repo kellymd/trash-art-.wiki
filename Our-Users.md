@@ -1,4 +1,4 @@
-The audience for our collection includes academic art historians, visual art researchers, art instructors of every education level and hobbyists. 
+The audience for our collection includes academic art historians, visual art researchers, art instructors of every education level, and hobbyists. 
 
 Particularly those interested in:
 * the emotion and the philosophy surrounding lost and found/discarded objects 
