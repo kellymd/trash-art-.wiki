@@ -1,4 +1,4 @@
-Welcome to the trash-art wiki!
+welcome to the dumpster
 
 # Table of Contents
 * Introduction
