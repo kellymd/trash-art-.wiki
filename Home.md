@@ -3,8 +3,8 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4c/Dumpster-non.JPG)
 
 ## Table of Contents
-* Introduction
-* Our Users
+* [Introduction](Introduction)
+* [Our Users] (Our Users)
 * Schema 
 * Schema Considerations
 * Application Profile 
