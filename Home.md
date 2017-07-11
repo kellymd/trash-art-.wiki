@@ -6,6 +6,6 @@
 * [Introduction](Introduction)
 * [Our Users](Our Users)
 * Schema 
-* Schema Considerations
+* [Schema Considerations](Schema Considerations)
 * Application Profile 
-* Functional Requirements 
+* [Functional Requirements](Functional Requirements) 
