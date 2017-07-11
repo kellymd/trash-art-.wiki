@@ -1,8 +1,8 @@
-**🗑 welcome to the dumpster 🗑 **
+# **🗑 welcome to the dumpster 🗑 **
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4c/Dumpster-non.JPG)
 
-# Table of Contents
+## Table of Contents
 * Introduction
 * Our Users
 * Schema 
