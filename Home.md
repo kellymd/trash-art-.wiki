@@ -1,4 +1,4 @@
-🗑 welcome to the dumpster 🗑 
+**🗑 welcome to the dumpster 🗑 **
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4c/Dumpster-non.JPG)
 
