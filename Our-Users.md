@@ -8,5 +8,5 @@ The audience for our collection includes academic art historians, visual art res
 * explorations of consumerism 
 * reclamations of disgust, especially as related to societal outsiders
 
-**User Needs and Metadata Considerations**
+**User Needs and Metadata Considerations:**
 In order to describe to our users the various objects in this collection, we adapted elements from both VRA Core and MODS into our schema. The collection includes places, art objects, and more traditional print and audiovisual items, and we wanted a metadata scheme that would adapt to this variety. 
