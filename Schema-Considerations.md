@@ -1,5 +1,7 @@
 **Overview of controlled vocabularies and encoding schemes used:**
+
 **Local vocabularies developed for this collection**
+
 **Schema considered for local schema**
 
 We have introduced three local elements that draw upon existing metadata schema.
