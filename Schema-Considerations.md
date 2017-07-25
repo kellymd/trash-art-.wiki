@@ -1,19 +1,23 @@
-**Overview of controlled vocabularies and encoding schemes used:**
 
-**Local vocabularies developed for this collection**
 
-**Schema considered for local schema**
+**Existing schemas considered for local schema**:
 
-We have introduced three local elements that draw upon existing metadata schema.
+`MODS`
+why
+
+`VRA CORE`
+why
+
+We have also introduced three local elements that draw upon existing metadata schema.
 
 `material`: 
 
-We are adapting the VRA Core element `material` to suit our collection items. Specifically, we are introducing a controlled vocabulary that better describes the types of material out of which our items are made. It will be helpful for users to be able to search by material type to discover items in our collection.
+We are adapting the VRA Core element `material` to suit our collection items. We are introducing a Boolean type of controlled vocabulary that better describes the types of material out of which our items are made, specifically a binary of "trash" or "not trash" to delineate between entities made of found objects and entities about found objects. It will be helpful for users to be able to search by this kind of material type to discover items in our collection.
 
 `themes`: 
 
-We drew upon Library of Congress Subject Headings (LCSH) for this local element. As with the `material` element, we are introducing a controlled vocabulary that reflects the items in our collection. Because many of our items are artwork, being able to search by theme will be useful for our users.
+We drew upon Library of Congress Subject Headings (LCSH) for this local element. As with the `material` element, we are introducing a controlled vocabulary that reflects the items in our collection. Because many of our items are artwork, being able to search by theme will be useful for our users. We decided on a controlled vocabulary because there are so many possible themes and synonyms. Having a controlled list will allow users to be much more efficient in finding what they're looking for, and give them ideas for themes they could look for. 
 
 `access`: 
 
-The nature of the collection items inspired this element. Several items are installations in public or private land or buildings. These items are further restricted by visiting hours. This element was also influenced by the dates element and the earliest and latest year date subelements. Instead, we are using start hour and end hour. 
+The nature of the collection items inspired this element. Several items are installations in public or private land or buildings. These items are further restricted by visiting hours. The structure of the element was inspired by the structure of dates in VRA core, which have two sub-elements, Earliest Date and Latest Date. We are organizing our hours with the same structure, with a Start Hour and an End Hour. 
