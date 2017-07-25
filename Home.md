@@ -5,7 +5,7 @@
 * [Our Users](Our-Users)
 * [Schema](https://github.com/kellymd/trash-art-/blob/master/trashart.xsd) 
 * [Schema Considerations](SchemaConsiderations)
-* Application Profile 
+* [Application Profile](https://github.com/kellymd/trash-art-/blob/master/Application%20Profile.xlsx) 
 * [Searching](Searching) 
 * [Local Vocabularies](LocalVocabularies)
 
