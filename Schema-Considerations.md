@@ -2,11 +2,11 @@
 
 **Existing schemas considered for local schema**:
 
-`MODS`
-why
+`MODS`  
+explanation
 
-`VRA CORE`
-why
+`VRA CORE`  
+explanation
 
 We have also introduced three local elements that draw upon existing metadata schema.
 
