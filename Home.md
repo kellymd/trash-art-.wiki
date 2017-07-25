@@ -9,3 +9,4 @@
 * [Schema Considerations](SchemaConsiderations)
 * Application Profile 
 * [Functional Requirements](FunctionalRequirements) 
+* [Local Vocabularies] (LocalVocabularies)
