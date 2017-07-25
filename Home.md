@@ -6,7 +6,7 @@
 * [Schema](https://github.com/kellymd/trash-art-/blob/master/trashart.xsd) 
 * [Schema Considerations](SchemaConsiderations)
 * Application Profile 
-* [Functional Requirements](FunctionalRequirements) 
+* [Searching](FunctionalRequirements) 
 * [Local Vocabularies](LocalVocabularies)
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4c/Dumpster-non.JPG)
