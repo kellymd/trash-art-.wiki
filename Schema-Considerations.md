@@ -16,7 +16,7 @@ We are adapting the VRA Core element `material` to suit our collection items. We
 
 `themes`: 
 
-We drew upon Library of Congress Subject Headings (LCSH) for this local element. As with the `material` element, we are introducing a controlled vocabulary that reflects the items in our collection. Because many of our items are artwork, being able to search by theme will be useful for our users. We decided on a controlled vocabulary because there are so many possible themes and synonyms. Having a controlled list will allow users to be much more efficient in finding what they're looking for, and give them ideas for themes they could look for. 
+As we used Library of Congress subject headings (LCSH) in other schemas, like MODS, we began to think about how to describe the themes of our objects, particularly artwork. However, we ultimately decided not to draw upon LCSH to create our vocabulary, as we found that the themes we wanted to encapsulate were too specific or not updated enough as they are in LCSH. As with the `material` element, we are introducing a controlled vocabulary that reflects the items in our collection. Because many of our items are artwork, being able to search by theme will be useful for our users. We decided on a controlled vocabulary because there are so many possible themes and synonyms. Having a controlled list will allow users to be much more efficient in finding what they're looking for, and give them ideas for themes they could look for. 
 
 `access`: 
 
