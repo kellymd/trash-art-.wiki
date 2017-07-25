@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Introduction](Introduction)
 * [Our Users](Our-Users)
-* Schema 
+* [Schema](https://github.com/kellymd/trash-art-/blob/master/trashart.xsd) 
 * [Schema Considerations](SchemaConsiderations)
 * Application Profile 
 * [Functional Requirements](FunctionalRequirements) 
