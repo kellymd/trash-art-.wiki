@@ -1,20 +1,20 @@
 **Themes**
 _Vocabulary:_
-Carnival
-Fun
-Depression
-Recycling
-Waste
-Consumerism
-Self-Reflection
-Disgust
-Subversion
-Art History
-Transformation
-Poverty
-Impermanence
-Sentimentality
-Existentialism
+Carnival  
+Fun  
+Depression  
+Recycling  
+Waste  
+Consumerism  
+Self-Reflection   
+Disgust  
+Subversion  
+Art History  
+Transformation  
+Poverty  
+Impermanence  
+Sentimentality  
+Existentialism  
 
 **Materials**
 
