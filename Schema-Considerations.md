@@ -1,12 +1,12 @@
+**Existing Schema Drawn Upon**:
 
+**`MODS`**  
+Metadata Object Description Schema (MODS) is an XML-based bibliographic description schema. The Library of Congress developed MODS to provide a middle way between the complex MARC and simple Dublin Core schema. It is usually used for published items like printed items and audiovisual materials. For our collection items, MODS provides much of the framework upon and elements around which we built our own schema.
 
-**Existing schemas considered for local schema**:
+**`VRA CORE`**  
+The Visual Resource Association created its VRA Core XML metadata schema to describe two- and three-dimensional architecture and artwork images. VRA Core is based partly on Dublin Core model. For the purposes of our collection, this schema has elements that are useful for describing artwork and installations. 
 
-`MODS`  
-explanation
-
-`VRA CORE`  
-explanation
+**Original Contributions to Schema:**
 
 We have also introduced three local elements that draw upon existing metadata schema.
 
