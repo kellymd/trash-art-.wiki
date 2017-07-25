@@ -4,7 +4,7 @@
 
 ## Table of Contents
 * [Introduction](Introduction)
-* [Our Users](OurUsers)
+* [Our Users](Our-Users)
 * Schema 
 * [Schema Considerations](SchemaConsiderations)
 * Application Profile 
